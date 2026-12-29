@@ -41,4 +41,4 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #define DYNAMIC_KEYMAP_LAYER_COUNT 6
 
 #define COMBO_ONLY_FROM_LAYER 0
-#define COMBO_TERM 50
+#define COMBO_TERM 150
