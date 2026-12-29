@@ -72,10 +72,10 @@ void oledkit_render_info_user(void) {
 
 #ifdef COMBO_ENABLE
 const uint16_t PROGMEM combo_spc_lng2[] = {KC_SPC, KC_LNG2, COMBO_END};
-const uint16_t PROGMEM combo_af[]       = {KC_A, KC_F, COMBO_END};
+//const uint16_t PROGMEM combo_af[]       = {KC_A, KC_F, COMBO_END};
 
 combo_t key_combos[] = {
     COMBO(combo_spc_lng2, MO(5)),   // Space + 英数 でレイヤー5
-    COMBO(combo_af, KC_LSFT),       // A + F を押している間だけ Shift
+    //COMBO(combo_af, KC_LSFT),       // A + F を押している間だけ Shift
 };
 #endif
